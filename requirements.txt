@@ -20,7 +20,7 @@ joblib>=1.6.0
 # Visualization
 matplotlib>=3.11.2
 seaborn>=0.13.2
-plotly>=7.1.0
+plotly>=7.2.0
 
 # Dashboard
 streamlit>=1.67.0
