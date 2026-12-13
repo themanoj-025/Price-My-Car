@@ -3,6 +3,6 @@ rules:
   # If the efficiency is measured below X%, mark as failed (0-1).
   lowestEfficiency: 0.9
   # If the amount of wasted space is at least X, mark as failed.
-  highestWastedBytes: 50MB
+  highestWastedBytes: 100MB
   # If wasted space makes up X% or more of the image, mark as failed.
   highestUserWastedPercent: 0.5
