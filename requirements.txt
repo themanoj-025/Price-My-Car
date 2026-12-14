@@ -43,7 +43,7 @@ msgpack>=1.2.4
 setuptools>=84.2.1
 
 # API observability
-fastapi>=0.165.1
+fastapi>=0.167.0
 uvicorn>=0.56.0
 slowapi>=0.1.9
 python-multipart>=0.0.34
