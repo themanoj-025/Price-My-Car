@@ -1,0 +1,3 @@
+Price-My-Car (AutoIntel v6.0): Interactive price prediction form, Deal Score fairness gauge, and 5-year depreciation trajectory curves.
+
+https://github.com/themanoj-025/Price-My-Car
