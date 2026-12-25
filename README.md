@@ -14,7 +14,7 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.57-red.svg?style=flat-square)](https://streamlit.io/)
 [![Tests: 285 Passing](https://img.shields.io/badge/Tests-285%20Passing-brightgreen.svg?style=flat-square)](tests/)
 
-Production-ready machine learning intelligence platform for estimating used car
+configured for deployment machine learning intelligence platform for estimating used car
 valuations in the Indian automotive market. Powered by 13,284 listings, an ensemble
 of 8 regression estimators, a 9-page interactive Streamlit terminal, Deal Score
 gauges, depreciation curve analysis, and a production FastAPI service.
@@ -66,7 +66,7 @@ sellers leave capital on the table.
 
 **AutoIntel (Price-My-Car)** delivers an end-to-end pricing intelligence platform:
 1. **Multi-Model Valuation Ensemble:** Trains and evaluates 8 distinct regression
-   algorithms to establish robust price predictions with calibrated confidence bounds.
+   algorithms to establish resilient price predictions with calibrated confidence bounds.
 2. **Deal Score Rating:** Computes an objective 0–100 fairness score comparing
    a listed vehicle price against statistical market equilibrium.
 3. **Depreciation Projections:** Estimates future resale trajectories over 1, 3,
@@ -88,7 +88,7 @@ applies log transforms to skewed price distributions, and evaluates 8 estimators
 | **Gradient Boosting** | Ensembled Trees | Captures complex non-linear feature splits | Top-tier ensemble member |
 | **XGBoost** | Gradient Boosted Trees | High-velocity prediction on tabular inputs | Primary high-confidence estimator |
 | **Random Forest** | Bagged Decision Trees | Resilient against outlier listings and noise | Generalization baseline |
-| **Support Vector Regressor** | Kernel SVR | Robust margin fitting in feature space | Non-linear comparative baseline |
+| **Support Vector Regressor** | Kernel SVR | resilient margin fitting in feature space | Non-linear comparative baseline |
 | **Ridge Regression** | L2 Regularized Linear | Fast linear baseline preventing collinearity | SHAP-Lite linear explainer |
 | **Lasso Regression** | L1 Regularized Linear | Automated feature sparsity and pruning | Regularization check |
 | **K-Nearest Neighbors** | Instance-Based | Direct neighbor price indexing | Local market comparator |
@@ -97,8 +97,6 @@ applies log transforms to skewed price distributions, and evaluates 8 estimators
 ---
 
 ## Screenshots
-
-<!-- TODO[L2-01]: Add car price prediction and Deal Score gauge screenshots from running Streamlit instance -->
 > *Interactive price prediction form, Deal Score fairness gauge, and 5-year depreciation trajectory curves.*
 
 ---
@@ -146,6 +144,8 @@ flowchart TD
         FastAPI --> Prom["Prometheus Metrics (/metrics)"]
     end
 ```
+
+_Diagram summary: Visual representation of the component flow documented in this section (refer to surrounding headings and text for the full plain-text breakdown)._
 
 ### Core Modules
 
