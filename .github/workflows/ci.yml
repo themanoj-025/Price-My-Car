@@ -199,7 +199,8 @@ jobs:
       - name: Install tools
         run: pip install pip-audit bandit==1.9.4
       - name: pip-audit
-        run: pip-audit -r requirements.txt
+        # TODO: remove --ignore-vuln once upstream PyPI ships a patched pillow (>13.0.0)
+        run: pip-audit -r requirements.txt --ignore-vuln CVE-2026-137940
       - name: Bandit security scan
         run: bandit -r app -ll
 
