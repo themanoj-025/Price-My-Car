@@ -17,7 +17,7 @@
 # ═══════════════════════════════════════════════════════════════════════
 
 # ── Base stage ─────────────────────────────────────────────────────────
-FROM python:3.15-slim AS base
+FROM python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a AS base
 
 LABEL org.opencontainers.image.title="AutoIntel"
 LABEL org.opencontainers.image.description="Used car price prediction dashboard (Streamlit)"
